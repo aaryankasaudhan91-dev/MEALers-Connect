@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="MEALers Connect: Links food donors with volunteers and NGOs, with AI safety checks." width="100%" />
+</p>
+
 # 🍽️ Mealer — Zero Hunger, Powered by Community
 
 > *"No one has ever become poor by giving."*
